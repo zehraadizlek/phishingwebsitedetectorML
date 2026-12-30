@@ -2,7 +2,7 @@
 **Live app:** https://phishingml.streamlit.app/
 **Can AI spot a fake website just by looking at it?**
 
-I once nearly got phished by a fake Harvard Review website. That led me to build this project. You upload a screenshot of a website, and the model tells you if it looks like a phishing page.
+I once got phished by a fake Harvard Review website. That led me to build this project. You upload a screenshot of a website, and the model tells you if it looks like a phishing page.
 
 ## How it works
 
